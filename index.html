@@ -1,67 +1,112 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#10131d" />
-  <meta name="description" content="Abdelrahman's personal portfolio — BCA student and AI & Machine Learning enthusiast exploring intelligent technologies and building practical projects." />
-  <title>Abdelrahman | Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111633">
+  <meta name="description" content="Abdelrahman Badi — AI Engineer and BCA student focused on AI, machine learning, data science, web and Android development.">
+  <title>Abdelrahman Badi | AI & Software Development</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">A</span><span>abdelrahman<span class="accent">.</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="navMenu">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Abdelrahman home"><span class="brand-mark">A</span><span>abdelrahman<span class="accent">.</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's talk</a>
+      </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-wrap" id="home">
+    <section class="hero section container" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
-        <p class="hero-kicker">Hello, I'm</p>
-        <h1>Abdelrahman<span class="accent">.</span></h1>
-        <h2>AI &amp; <span class="muted">Engineer</span></h2>
-        <p class="hero-description">I’m a BCA student interested in artificial intelligence and machine learning. I’m building my foundations in Python, exploring how intelligent systems work, and turning what I learn into practical projects.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="text-link" href="#about">A little about me <span>→</span></a></div>
-        <div class="hero-meta"><span>BASED IN PUNE, INDIA</span><span class="meta-line"></span><span>ALWAYS LEARNING</span></div>
+        <div class="eyebrow"><span class="status-dot"></span> Open to learning and opportunities · Pune, India</div>
+        <h1>Abdelrahman Badi</h1>
+        <p class="role">AI Engineer and BCA Student</p>
+        <p class="intro">I’m an AI Engineer and BCA student interested in building intelligent, practical solutions. My learning spans AI and machine learning, data science, web development, and Android app development with Kotlin.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work</a>
+          <a class="button button-outline" href="https://github.com/abdelrhman-badi" target="_blank" rel="noopener noreferrer">View GitHub</a>
+        </div>
       </div>
       <div class="hero-visual">
-<div class="photo-frame">
-    <img src="profile.jpg" alt="Abdelrahman standing in a white shirt and light blue jeans" />
-    <div class="photo-tag">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><span class="visual-index">01 / 05</span>
-      </div>
-      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
-    </section>
-
-    <section class="section-wrap section-block" id="about">
-      <div class="section-heading"><p class="section-label">01 — ABOUT ME</p><h2>A little about <span class="serif-accent">my journey.</span></h2></div>
-      <div class="about-grid"><p class="about-lead">I’m a Bachelor of Computer Applications student at <strong>Symbiosis Institute of Computer Studies and Research (SICSR), Pune.</strong></p><div class="about-detail"><p>I’m especially interested in how artificial intelligence and machine learning can help solve real-world problems. I’m strengthening my programming foundations, learning Python, and exploring data, intelligent systems, cybersecurity, and web development.</p><p>This portfolio will grow alongside me — from my first experiments to more complete projects and real-world experience.</p><a class="inline-link" href="#contact">Have something in mind? <span>↗</span></a></div></div>
-    </section>
-
-    <section class="section-wrap section-block" id="skills">
-      <div class="section-heading"><p class="section-label">02 — WHAT I'M LEARNING</p><h2>Tools, topics <span class="serif-accent">& curiosity.</span></h2><p class="section-intro">My current learning path, with a growing focus on AI and machine learning.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · Kotlin · Java</p><span class="skill-note">Building strong fundamentals</span></article>
-        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">◈</div><h3>Web & Databases</h3><p>HTML · CSS · JavaScript · SQL</p><span class="skill-note">Learning to build useful apps</span></article>
-        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">✳</div><h3>AI & Machine Learning</h3><p>AI fundamentals · ML concepts · Python</p><span class="skill-note">Building foundations and practical understanding</span></article>
+        <div class="photo-frame"><img src="assets/profile.webp" alt="Portrait of Abdelrahman Badi, AI Engineer" fetchpriority="high"></div>
       </div>
     </section>
 
-    <section class="projects-section" id="projects"><div class="section-wrap section-block"><div class="section-heading projects-heading"><p class="section-label">03 — SELECTED WORK</p><h2>Ideas becoming <span class="serif-accent">projects.</span></h2><p class="section-intro">A space for university assignments, personal experiments, and things I build next.</p></div><div class="project-grid" id="projectGrid"></div><p class="project-hint">More projects will appear here as I build and publish them.</p></div></section>
+    <section class="section section-border" id="about">
+      <div class="container">
+        <h2>A little about <em>my journey.</em></h2>
+        <div class="about-grid">
+          <h3>I’m a Bachelor of Computer Applications student at <span class="accent">Symbiosis Institute of Computer Studies and Research (SICSR), Pune.</span></h3>
+          <div class="about-text">
+            <p>I’m interested in using artificial intelligence and data science to solve real-world problems. I’m also developing my software skills through programming, data structures and algorithms, full-stack web development, and mobile application development using Kotlin and Android Studio.</p>
+            <p>This portfolio will grow alongside me — from learning experiments to more complete projects and real-world experience.</p>
+            <a class="inline-link" href="mailto:abdlformal@gmail.com">Have something in mind?</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="section-wrap section-block" id="education"><div class="section-heading"><p class="section-label">04 — EDUCATION</p><h2>Where I’m <span class="serif-accent">learning.</span></h2></div><div class="education-card"><div class="edu-date">CURRENT</div><div><h3>Bachelor of Computer Applications (BCA)</h3><p class="edu-place">Symbiosis Institute of Computer Studies and Research · Pune, India</p><p class="edu-description">Studying computer applications, programming, software concepts, databases, and emerging technologies.</p></div><span class="edu-symbol">↗</span></div></section>
+    <section class="section section-border" id="skills">
+      <div class="container">
+        <h2>Tools, topics <em>& curiosity.</em></h2>
+        <p class="section-lead">My current learning path, with a growing focus on AI and machine learning.</p>
+        <div class="skill-grid">
+          <article class="skill-card"><h3>Programming</h3><p>Python · C · JavaScript · PHP · Kotlin</p><small>Developing programming and problem-solving foundations</small></article>
+          <article class="skill-card"><h3>Web Development</h3><p>HTML · CSS · JavaScript · PHP</p><small>Frontend and backend web development</small></article>
+          <article class="skill-card"><h3>AI & Data Science</h3><p>Artificial Intelligence · Machine Learning · Data Science</p><small>Exploring data-driven and intelligent solutions</small></article>
+          <article class="skill-card"><h3>Mobile Development</h3><p>Kotlin · Android Studio</p><small>Learning to build Android applications</small></article>
+        </div>
+      </div>
+    </section>
 
-    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><p class="section-label">05 — GET IN TOUCH</p><h2>Let’s make<br><span class="serif-accent">something useful.</span></h2><p>I’m always happy to connect, learn, and talk about interesting ideas.</p><a class="button button-primary" id="emailLink" href="mailto:your.email@example.com">Send me an email <span>↗</span></a><div class="social-links" id="socialLinks"></div></div></section>
+    <section class="section section-border" id="projects">
+      <div class="container">
+        <h2>Ideas becoming <em>projects.</em></h2>
+        <p class="section-lead">A space for university assignments, personal experiments, and things I build next.</p>
+        <div class="project-grid">
+          <article class="project-card"><h3>NutriCare Sudan</h3><p>A health-tech concept focused on early detection of maternal and child malnutrition using digital screening, risk scoring, and connected health services.</p><div class="tags"><span>AI concept</span><span>Healthcare</span><span>IoT</span></div></article>
+          <article class="project-card"><h3>Android learning apps</h3><p>Small Android and Kotlin practice applications built while learning mobile programming and user-interface components.</p><div class="tags"><span>Kotlin</span><span>Android</span><span>XML</span></div></article>
+          <article class="project-card project-next"><h3>More coming soon</h3><p>I’m working on new ideas and strengthening my development skills. This space will be updated with future projects.</p><div class="tags"><span>In progress</span><span>Learning</span></div></article>
+        </div>
+        <p class="project-footnote">More projects will appear here as I build and publish them.</p>
+      </div>
+    </section>
+
+    <section class="section section-border" id="education">
+      <div class="container">
+        <h2>Where I’m <em>learning.</em></h2>
+        <div class="education-row"><span class="education-status">CURRENT</span><div><h3>Bachelor of Computer Applications (BCA)</h3><p class="education-place">Symbiosis Institute of Computer Studies and Research · Pune, India</p><p>Studying computer applications, programming, software concepts, databases, and emerging technologies.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <h2>Let’s make<br><em>something useful.</em></h2>
+        <p>I’m always happy to connect, learn, and talk about interesting ideas.</p>
+        <div class="contact-actions">
+          <a class="button button-dark" href="mailto:abdlformal@gmail.com">Send me an email</a>
+          <a class="contact-email" href="mailto:abdlformal@gmail.com">abdlformal@gmail.com</a>
+          <a class="contact-email" href="https://www.linkedin.com/in/abdelrahman-badi-4a2985394/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>abdelrahman<span class="accent">.</span></span></a><span>Designed to grow. © <span id="year"></span> Abdelrahman</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">A</span><span>abdelrahman<span class="accent">.</span></span></a>
+      <span class="copyright">Designed to grow. © <span id="year">2026</span> Abdelrahman</span>
+      <div class="footer-links"><a href="https://github.com/abdelrhman-badi" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#home">Back to top</a></div>
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
