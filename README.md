@@ -25,6 +25,3 @@ If the repository uses a `/docs` publishing folder or a `gh-pages` branch, place
 - The profile photo is a small crop from a screenshot. Replace `assets/profile.webp` with your original photo (same filename) for a sharper image.
 - Confirm the GitHub username/link in the footer is correct.
 - Project cards are based on the information visible in your current portfolio; add repository/demo links when you have them.
-
-
-
